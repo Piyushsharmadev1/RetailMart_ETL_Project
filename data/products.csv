@@ -1,0 +1,16 @@
+product_id,product_name,category,price
+P001,Basmati Rice 5kg,Grocery,650
+P002,Sunflower Oil 1L,Grocery,180
+P003,Wheat Flour 5kg,Grocery,220
+P004,Toor Dal 1kg,Grocery,140
+P005,Bluetooth Earbuds,Electronics,1499
+P006,LED Bulb 9W,Electronics,99
+P007,Cotton T-Shirt,Apparel,499
+P008,Denim Jeans,Apparel,1299
+P009,Face Wash 100ml,Beauty,199
+P010,Shampoo 340ml,Beauty,249
+P011,Notebook Pack of 5,Stationery,150
+P012,Ball Pen Pack of 10,Stationery,60
+P013,Non-stick Pan,Home & Kitchen,899
+P014,Bedsheet Double,Home & Kitchen,799
+P015,Wall Clock,Home & Kitchen,349

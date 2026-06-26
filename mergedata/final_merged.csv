@@ -1,0 +1,9 @@
+sale_id,store_id,product_id,quantity,sale_date,amount,product_name,category,price,store_name,city,region,total_revenue
+T0001,S01,P001,2,2024-01-05,1300.0,Basmati Rice 5kg,Grocery,650,RetailMart Andheri,Mumbai,West,1300
+T0002,S02,P005,0,2024-01-05,1499.0,Bluetooth Earbuds,Electronics,1499,RetailMart Connaught Place,Delhi,North,0
+T0004,S01,P002,5,2024-01-06,900.0,Sunflower Oil 1L,Grocery,180,RetailMart Andheri,Mumbai,West,900
+T0005,S04,P011,0,2024-01-07,600.0,Notebook Pack of 5,Stationery,150,RetailMart T Nagar,Chennai,South,0
+T0007,S06,P009,2,2024-01-08,398.0,Face Wash 100ml,Beauty,199,RetailMart Hinjewadi,Pune,West,398
+T0008,S07,P006,0,2024-01-08,990.0,LED Bulb 9W,Electronics,99,RetailMart Banjara Hills,Hyderabad,South,0
+T0013,S03,P015,2,2024-01-11,698.0,Wall Clock,Home & Kitchen,349,RetailMart Koramangala,Bangalore,South,698
+T0015,S12,P012,6,2024-01-12,360.0,Ball Pen Pack of 10,Stationery,60,RetailMart Patia,Bhubaneswar,East,360

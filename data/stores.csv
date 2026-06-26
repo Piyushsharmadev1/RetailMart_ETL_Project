@@ -1,0 +1,16 @@
+store_id,store_name,city,region
+S01,RetailMart Andheri,Mumbai,West
+S02,RetailMart Connaught Place,Delhi,North
+S03,RetailMart Koramangala,Bangalore,South
+S04,RetailMart T Nagar,Chennai,South
+S05,RetailMart Park Street,Kolkata,East
+S06,RetailMart Hinjewadi,Pune,West
+S07,RetailMart Banjara Hills,Hyderabad,South
+S08,RetailMart Navrangpura,Ahmedabad,West
+S09,RetailMart Vaishali Nagar,Jaipur,North
+S10,RetailMart Hazratganj,Lucknow,North
+S11,RetailMart Sector 17,Chandigarh,North
+S12,RetailMart Patia,Bhubaneswar,East
+S13,RetailMart MG Road,Indore,Central
+S14,RetailMart Boring Road,Patna,East
+S15,RetailMart Vastrapur,Surat,West
